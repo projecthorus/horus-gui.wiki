@@ -5,4 +5,5 @@
 * pip install pyinstaller
 * Now run: pyinstaller horus-gui.spec
 * Should build OK!
+  * This will create a directory 'dist/horus-gui' with lots of files in it, including horus-gui.exe
 * Drop in libhorus.dll built using instructions here: https://github.com/projecthorus/horusdemodlib/wiki/Building-under-Windows-using-MinGW.
