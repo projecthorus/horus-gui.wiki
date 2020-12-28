@@ -16,6 +16,6 @@
 # OSX
 (Assuming you have Python 3.7 available via Macports)
 * Get to the point of having horus-gui running from the terminal, by following the instructions on the main README.md
-* Note that you need to have horusdemodlib in a directory up from horus-gui (e.g. ../horusdemodlib/ exists)
+* Note that you need to have horusdemodlib in a directory up from horus-gui (e.g. `../horusdemodlib/` exists, and is built. In particular, we need `../horusdemodlib/build/src/libhorus.dylib`)
 * pip install pyinstaller
 * pyinstaller horus-gui_osx.spec
