@@ -19,3 +19,9 @@
 * Note that you need to have horusdemodlib in a directory up from horus-gui (e.g. `../horusdemodlib/` exists, and is built. In particular, we need `../horusdemodlib/build/src/libhorus.dylib`)
 * pip install pyinstaller
 * pyinstaller horus-gui_osx.spec
+
+Then, you will need to edit the Info.plist file within the generated appbundle, and add into the `<dict>` section:
+```
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Horus-GUI needs audio access to receive telemetry.</string>
+```
