@@ -1,5 +1,5 @@
 # Windows
-* Use stock Python 3.7 for Windows (no Anaconda Python!!!)
+* Use stock Python 3.7 for Windows (no Anaconda Python!!!). (Note - Python 3.7.9 is used to ensure Win 7 support)
 * Create and enter venv (python -m venv venv, etc...)
 * Install PyAudio from wheel here: https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio  (pip install filename.whl)
 * Then get rest of dependencies with: pip install -r requirements.txt
