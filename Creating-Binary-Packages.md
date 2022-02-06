@@ -1,11 +1,11 @@
 # Windows
-* Use stock Python 3.7 for Windows (no Anaconda Python!!!). (Note - Python 3.7.9 is used to ensure Win 7 support)
+* Use stock Python 3.7 for Windows (no Anaconda Python!!!). (Note - Python 3.7 is used to ensure Win 7 support)
 * Create and enter venv (python -m venv venv, etc...)
 * Install PyAudio from wheel here: https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio  (get the cp37m-win_amd64 wheel, then `pip install filename.whl`)
 * Then get rest of dependencies with: pip install -r requirements.txt
 * pip install pyinstaller
 * Download libhorus.dll from the [latest release](https://github.com/projecthorus/horusdemodlib/releases) into the current directory.
-* Copy the following DLLs from a MinGW-64 installation (Program Files\mingw-w64\x86_64<blah>\mingw64\bin\) into the current directory:
+* Copy the following DLLs from a MinGW-64 installation (C:\mingw64\bin\) into the current directory:
   * libgcc_s_seh-1.dll
   * libwinpthread-1.dll
   * libstdc++-6.dll
