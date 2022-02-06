@@ -6,7 +6,7 @@
 * pip install pyinstaller
 * Download libhorus.dll from the [latest release](https://github.com/projecthorus/horusdemodlib/releases) into the current directory.
 * Copy the following DLLs from a MinGW-64 installation (Program Files\mingw-w64\x86_64<blah>\mingw64\bin\) into the current directory:
-  * libgcc_s_seh-1.dll. (this might need to be libgcc_s_dw2-1.dll in newer mingw versions)
+  * libgcc_s_seh-1.dll
   * libwinpthread-1.dll
   * libstdc++-6.dll
 * Now run: pyinstaller horus-gui_win.spec
