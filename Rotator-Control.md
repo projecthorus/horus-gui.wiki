@@ -45,4 +45,13 @@ To configure PSTRotator to receive UDP commands, go to the `Communication` Menu,
 
 ## Configuring Horus-GUI for Rotator Control
 
-
+In short:
+* Make sure your latitude and longitude are set correctly in the 'Habitat' tab.
+* Go to the 'Rotator' tab in the Horus-GUI settings area (bottom left of the window)
+* Select the appropriate rotator type from the drop-down list (rotctld or PSTRotator)
+* Enter the hostname where the rotator server is running. This might be `localhost`, or some other address on your network.
+* If using rotctld, set the port to 4533, if using PSTRotator, set the port to 12000.
+* Once you are receiving telemetry, click 'Start'.
+* For rotctld, if the server connection was successful, the Status will change to `Connected`. As PSTRotator uses UDP packets, there's no way of knowing if the connection is successful...
+* As Horus Binary packets are received, the rotator will be commanded to point to the calculated azimuth and elevation!
+* To stop rotator control, click 'Stop'.
