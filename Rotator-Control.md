@@ -41,7 +41,7 @@ RPRT 0
 ### PSTRotator
 [PSTRotator](https://www.qsl.net/yo3dmu/index_Page346.htm) is closed-source Windows-only software that supports a wide range of rotators. Support has been added for this software primarily as it's fairly popular on Windows platforms, and it provides a simple UDP network interface for remote control. A user manual for PSTRotator can be found [here](http://www.pstrotator.com/ANT/PstRotator%20User%20Manual.pdf)
 
-To configure PSTRotator to receive UDP commands, go to the `Communication` Menu, then click `UDP Control Setup`. Set the IP address to whatever your computers IP address is, and click 'Save Settings'. You can then enable UDP control from the `Setup` menu, by clicking `UDP Control`. A tick should be present next to it when it is enabled.
+To configure PSTRotator to receive UDP commands, go to the `Communication` Menu, then click `UDP Control Setup`. Set the IP address to whatever your computers IP address is (if running Horus-GUI and PSTRotator on the same machine, just set this to `127.0.0.1`, and click 'Save Settings'. You can then enable UDP control from the `Setup` menu, by clicking `UDP Control`. A tick should be present next to it when it is enabled.
 
 ## Configuring Horus-GUI for Rotator Control
 
