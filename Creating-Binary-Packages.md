@@ -12,7 +12,20 @@
 * Download libhorus.dll and put into the current directory: https://github.com/projecthorus/horusdemodlib/releases/download/v0.1.21/libhorus.dll
 * Can now test starting Horus-GUI by running: python horus-gui.py
 
-(So what happens if we use a newer python version? Horus-GUI does work fine under Python 3.9, so maybe we try that? That means no more Windows 7 support, but oh well.)
+(May experience issues when trying to start the decoder, saying it cant find the DLL file... need to investigate).
+
+### Python 3.11 notes
+Horus-GUI seems to run OK under Python 3.11.3 on Windows (unsure about stability).
+* Download: https://www.python.org/ftp/python/3.11.3/python-3.11.3-amd64.exe
+* Make venv: python -m venv venv
+  * If you have multiple installs of python, you will need to replace 'python' with the full path to python.exe e.g.: C:\Users\USERNAME\AppData\Local\Programs\Python\Python311\python.exe -m venv venv
+* Enter venv: venv\Scripts\activate.bat
+* Then get rest of dependencies with: pip install -r requirements.txt
+* Download libhorus.dll and put into the current directory: https://github.com/projecthorus/horusdemodlib/releases/download/v0.1.21/libhorus.dll
+* Can now test starting Horus-GUI by running: python horus-gui.py
+
+Same issue with finding the DLL happens. Unsure why. Works fine once built using pyinstaller (instructions below).
+
 
 ## Building a EXE file
 * pip install pyinstaller
