@@ -21,6 +21,7 @@ Horus-GUI seems to run OK under Python 3.11.3 on Windows (unsure about stability
   * If you have multiple installs of python, you will need to replace 'python' with the full path to python.exe e.g.: C:\Users\USERNAME\AppData\Local\Programs\Python\Python311\python.exe -m venv venv
 * Enter venv: venv\Scripts\activate.bat
 * Then get rest of dependencies with: pip install -r requirements.txt
+  * Note there is no need to get pyaudio separately, we can just get this via pip.
 * Download libhorus.dll and put into the current directory: https://github.com/projecthorus/horusdemodlib/releases/download/v0.1.21/libhorus.dll
 * Can now test starting Horus-GUI by running: python horus-gui.py
 
