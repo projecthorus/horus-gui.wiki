@@ -1,4 +1,7 @@
 # Windows
+
+This all assumes you have the horus-gui source somewhere on your computer, either acquired via git or from a downloaded archive from the releases page. The commands below should be run within the horus-gui directory.
+
 ## Setting up to run Horus-GUI
 * Use stock Python 3.7 for Windows (no Anaconda Python!!!). (Note - Python 3.7 is used to ensure Win 7 support)
   * https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe
