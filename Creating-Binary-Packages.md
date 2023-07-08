@@ -17,13 +17,15 @@
 ### Python 3.11 notes
 Horus-GUI seems to run OK under Python 3.11.3 on Windows (unsure about stability).
 * Download: https://www.python.org/ftp/python/3.11.3/python-3.11.3-amd64.exe
-* Make venv: python -m venv venv
-  * If you have multiple installs of python, you will need to replace 'python' with the full path to python.exe e.g.: C:\Users\USERNAME\AppData\Local\Programs\Python\Python311\python.exe -m venv venv
-* Enter venv: venv\Scripts\activate.bat
-* Then get rest of dependencies with: pip install -r requirements.txt
-  * Note there is no need to get pyaudio separately, we can just get this via pip.
+  * When installing, you can choose to have python added to your system path.
+* Open a command prompt and run `python` to make sure you're running the right version.
+* Make venv: `python -m venv venv`
+  * If you have multiple installs of python, you will need to replace 'python' with the full path to python.exe e.g.: `C:\Users\USERNAME\AppData\Local\Programs\Python\Python311\python.exe -m venv venv`
+* Enter venv: `venv\Scripts\activate.bat`
+* Then get rest of dependencies with: `pip install -r requirements.txt`
+  * Note there is no need to get pyaudio separately, we can just get this via pip in this version!
 * Download libhorus.dll and put into the current directory: https://github.com/projecthorus/horusdemodlib/releases/download/v0.1.21/libhorus.dll
-* Can now test starting Horus-GUI by running: python horus-gui.py
+* Can now test starting Horus-GUI by running: `python horus-gui.py`
 
 Same issue with finding the DLL happens. Unsure why. Works fine once built using pyinstaller (instructions below).
 
