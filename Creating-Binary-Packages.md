@@ -11,8 +11,7 @@
 * Then get rest of dependencies with: pip install -r requirements.txt
 * Download libhorus.dll and put into the current directory: https://github.com/projecthorus/horusdemodlib/releases/download/v0.1.21/libhorus.dll
 * Can now test starting Horus-GUI by running: python horus-gui.py
-
-(May experience issues when trying to start the decoder, saying it cant find the DLL file... need to investigate).
+  * Seems to be some issues finding libhorus.dll, so we can override the lib search path by running: `python horus-gui.py --libfix`
 
 ### Python 3.11 notes
 Horus-GUI seems to run OK under Python 3.11.3 on Windows (unsure about stability).
@@ -26,8 +25,8 @@ Horus-GUI seems to run OK under Python 3.11.3 on Windows (unsure about stability
   * Note there is no need to get pyaudio separately, we can just get this via pip in this version!
 * Download libhorus.dll and put into the current directory: https://github.com/projecthorus/horusdemodlib/releases/download/v0.1.21/libhorus.dll
 * Can now test starting Horus-GUI by running: `python horus-gui.py`
+  * Seems to be some issues finding libhorus.dll, so we can override the lib search path by running: `python horus-gui.py --libfix`
 
-Same issue with finding the DLL happens. Unsure why. Works fine once built using pyinstaller (instructions below).
 
 
 ## Building a EXE file
