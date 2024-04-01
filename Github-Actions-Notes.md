@@ -5,8 +5,7 @@ Some notes to try and develop Github actions to build Horus-GUI automatically.
 ## Dependencies
 * mingw32
 * cmake
-* Python 3.11
-* 
+* Python 3.11 (and pip)
 
 
 ## Build horusdemodlib
