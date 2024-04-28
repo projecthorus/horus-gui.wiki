@@ -12,7 +12,7 @@ This all assumes you have the horus-gui source somewhere on your computer, eithe
 * Install PyAudio from wheel here: https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio  (get the cp37m-win_amd64 wheel, then `pip install filename.whl`)
   * For python 3.7: https://download.lfd.uci.edu/pythonlibs/archived/cp37/PyAudio-0.2.11-cp37-cp37m-win_amd64.whl
 * Then get rest of dependencies with: pip install -r requirements.txt
-* We now need to build libhorus.dll - see here: https://github.com/projecthorus/horusdemodlib/wiki/7-Building-HorusDemodLib-under-Windows-using-MinGW.
+* We now need to build libhorus.dll - see here: https://github.com/projecthorus/horusdemodlib/wiki/7-Building-HorusDemodLib-under-Windows-using-MinGW We need libhorus.dll in the current directory.
 * Can now test starting Horus-GUI by running: python horus-gui.py
   * Seems to be some issues finding libhorus.dll, so we can override the lib search path by running: `python horus-gui.py --libfix`
 
