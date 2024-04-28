@@ -16,8 +16,8 @@ This all assumes you have the horus-gui source somewhere on your computer, eithe
 * Can now test starting Horus-GUI by running: python horus-gui.py
   * Seems to be some issues finding libhorus.dll, so we can override the lib search path by running: `python horus-gui.py --libfix`
 
-### Python 3.11 notes
-Horus-GUI seems to run OK under Python 3.11.3 on Windows (unsure about stability).
+### Python 3.11 notes (Windows 10 or newer only)
+Horus-GUI seems to run OK under Python 3.11.3 on Windows 10/11.
 * Download: https://www.python.org/ftp/python/3.11.3/python-3.11.3-amd64.exe
   * When installing, you can choose to have python added to your system path.
 * Open a command prompt and run `python` to make sure you're running the right version.
